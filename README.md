@@ -18,4 +18,9 @@ Untuk mengatasi masalah tersebut, diperlukan aplikasi donasi berbasis User-Cente
 
 dokumentasi UI/UX
 https://github.com/yyestc/UI-UX-sharegoods-aplikasi-relawan-dan-donasi/issues/2#issue-4612944880
+
+PERANGKAT YANG DIGUNAKAN
+1. figma sebagai perancangan ui dan design sysytem
+2. microsoft word sebagai penyusunan proposal
+
    
