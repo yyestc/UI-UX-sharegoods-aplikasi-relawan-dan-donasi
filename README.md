@@ -17,4 +17,5 @@ Untuk mengatasi masalah tersebut, diperlukan aplikasi donasi berbasis User-Cente
  4. tracking donasi
 
 dokumentasi UI/UX
+https://github.com/yyestc/UI-UX-sharegoods-aplikasi-relawan-dan-donasi/issues/2#issue-4612944880
    
